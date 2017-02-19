@@ -1,10 +1,12 @@
-# Tietorakenteiden harjoitustyö periodi 3, kevät 2017
+# Tietorakenteiden harjoitustyö periodi 4, kevät 2017
 ## Ohjaaja
 
 * Saska Dönges, saskeli@ircnet, (etunimi@cs.helsinki.fi)
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus keskiviikkona 18.1. klo 14-16 luokassa B119. Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
+Kaikille pakollinen aloitustilaisuus keskiviikkona 15.3. klo 16-18 luokassa B119. 
+
+Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
@@ -14,7 +16,7 @@ Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
 
 ## Demotilaisuus
-[Demotilaisuus](Demotilaisuus). Torstaina 2.3. kello 14, exactumin luokassa B119.
+[Demotilaisuus](Demotilaisuus). TBD.
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
