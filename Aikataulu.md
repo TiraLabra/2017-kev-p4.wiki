@@ -54,7 +54,6 @@
    * Viikkoraportti numero 6
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
-   * Toinen vertaisarviointi tehtynä
 
 ## Demotilaisuus
 
