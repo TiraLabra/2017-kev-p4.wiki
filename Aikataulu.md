@@ -49,7 +49,7 @@
 
 # Viikko 6:
 
-* Palautus 5: maanantai 29.4. klo 23:59
+* Palautus 6: maanantai 29.4. klo 23:59
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 6
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
