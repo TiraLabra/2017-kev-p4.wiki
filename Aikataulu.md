@@ -59,7 +59,7 @@
 
 * TBD
 
-# LOPULLINEN PALAUTUS perjantai 13.5. klo 23:59
+# LOPULLINEN PALAUTUS perjantai 12.5. klo 23:59
 * Dokumentaatio: 
     * 100% kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
