@@ -21,7 +21,7 @@
 * Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 3: maanantai 1.4. klo 23:59
+* Palautus 3: lauantai 1.4. klo 23:59
     * Dokumentaatio: Kirjoitettu koodi kommentoitu.
     * Viikkoraportti numero 3
     * Ohjelma: Ohjelman ydinalue edennyt, aloitettu mahdollisesti jo omien tietorakenteiden toteutus.
@@ -30,7 +30,7 @@
 # Viikko 4:
 * Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 
-* Palautus 4: maanantai 8.4. klo 23:59
+* Palautus 4: lauantai 8.4. klo 23:59
     * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Viikkoraportti numero 4
@@ -40,7 +40,7 @@
  
 # Viikko 5:
 
-* Palautus 5: maanantai 22.4. klo 23:59
+* Palautus 5: lauantai 22.4. klo 23:59
    * Toinen vertaisarviointi tehtynä
    * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
    * Viikkoraportti numero 5
@@ -49,7 +49,7 @@
 
 # Viikko 6:
 
-* Palautus 6: maanantai 29.4. klo 23:59
+* Palautus 6: lauantai 29.4. klo 23:59
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 6
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
