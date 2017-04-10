@@ -19,7 +19,7 @@ Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 [Demotilaisuus](Demotilaisuus) järjestetään **keskiviikkona** 3.5. luokassa **B222** kello **16**. Mikäli et pääse paikalle, ilmoita siitä mahdollisimman ajoissa ohjaajalle niin järjestetään korvaavaa tilaisuutta tai tehtävää.
 
 ## Kurssin suorittaminen
-Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
+Kurssin työmäärä on opintopisteiden (3-4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
  
 Kurssilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelman. Ongelmanratkaisuun käytetään sopivia algoritmeja sekä tietorakenteita. Oppimismatriisin tiedoista poiketen, opiskelja valitsee ratkaistavan ongelman yhdessä ohjaajan kanssa. Suoritus ei edellytä oman algoritmin kehittämistä. Tämäkin on mahdollista, mikäli opiskelija haluaa haastavamman aiheen. Keskeistä työssä on, että ohjelma on toimiva ja tehokas. Sen tulee kaikissa tapauksissa antaa nopeasti oikea vastaus. Työn aiheesta riippuu, miten suuria tapauksia ohjelman tulee pystyä käsittelemään. Tämä sovitaan ohjaajan kanssa. Mahdollisia aiheita voi katsoa [täältä](Aiheita).
 
